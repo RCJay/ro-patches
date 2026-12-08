@@ -1,0 +1,32 @@
+# Config for Patcher.exe (rpatchur v0.3.0). Goes next to Patcher.exe in the client folder.
+# The patcher cannot update itself or this file, so keep these URLs stable.
+window:
+  title: RO Private Server - Patcher
+  width: 780
+  height: 580
+  resizable: false
+
+play:
+  path: 2025-06-04_Ragexe_1748494356_clientinfo.xml_patched.exe
+  arguments: ["1sak1"]
+  exit_on_success: true
+
+setup:
+  path: opensetup.exe
+  arguments: []
+  exit_on_success: false
+
+web:
+  index_url: https://rcjay.github.io/ro-patches/index.html
+  patch_servers:
+    - name: GitHub
+      plist_url: https://rcjay.github.io/ro-patches/plist.txt
+      patch_url: https://rcjay.github.io/ro-patches/data/
+
+client:
+  default_grf_name: palettes.grf
+
+patching:
+  in_place: true
+  check_integrity: true
+  create_grf: true
