@@ -1,1 +1,21 @@
-[]
+[
+ {
+  "date": "2026-12-09",
+  "title": "Palettes and item descriptions",
+  "notes": [
+   "All custom palettes (dye colours)",
+   "Updated item descriptions",
+   "Updated skill descriptions",
+   "Random option names"
+  ],
+  "files": [
+   "0001_palettes_and_item_descriptions.thor",
+   "0002_palettes_and_item_descriptions_palettes1.thor",
+   "0003_palettes_and_item_descriptions_palettes2.thor",
+   "0004_palettes_and_item_descriptions_palettes3.thor",
+   "0005_palettes_and_item_descriptions_palettes4.thor",
+   "0006_palettes_and_item_descriptions_palettes5.thor",
+   "0007_palettes_and_item_descriptions_palettes6.thor"
+  ]
+ }
+]
