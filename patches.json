@@ -37,5 +37,15 @@
   "files": [
    "0009_cracker_delay_option.thor"
   ]
+ },
+ {
+  "date": "2026-12-15",
+  "title": "Instrument and whip options",
+  "notes": [
+   "Instruments and whips can roll skill options: Musical Strike, Slinging Arrow and Arrow Vulcan"
+  ],
+  "files": [
+   "0010_instrument_and_whip_options.thor"
+  ]
  }
 ]
