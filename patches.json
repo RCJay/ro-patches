@@ -17,5 +17,15 @@
    "0006_palettes_and_item_descriptions_palettes5.thor",
    "0007_palettes_and_item_descriptions_palettes6.thor"
   ]
+ },
+ {
+  "date": "2026-12-15",
+  "title": "Armor class descriptions",
+  "notes": [
+   "Armors for transcendent 2nd classes now also list Star Gladiator and Soul Linker"
+  ],
+  "files": [
+   "0008_armor_class_descriptions.thor"
+  ]
  }
 ]
