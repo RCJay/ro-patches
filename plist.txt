@@ -6,3 +6,4 @@
 6 0006_palettes_and_item_descriptions_palettes5.thor
 7 0007_palettes_and_item_descriptions_palettes6.thor
 8 0008_armor_class_descriptions.thor
+9 0009_cracker_delay_option.thor

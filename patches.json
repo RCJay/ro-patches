@@ -27,5 +27,15 @@
   "files": [
    "0008_armor_class_descriptions.thor"
   ]
+ },
+ {
+  "date": "2026-12-15",
+  "title": "Cracker delay option",
+  "notes": [
+   "Guns can roll a new option: Cracker After-cast Delay -10-15%"
+  ],
+  "files": [
+   "0009_cracker_delay_option.thor"
+  ]
  }
 ]
