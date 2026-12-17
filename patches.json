@@ -47,5 +47,15 @@
   "files": [
    "0010_instrument_and_whip_options.thor"
   ]
+ },
+ {
+  "date": "2026-12-17",
+  "title": "Name Change Coupon",
+  "notes": [
+   "Name Change Coupon in the cash shop (1000 points): rename your character at character select, even while in a party or guild"
+  ],
+  "files": [
+   "0011_name_change_coupon.thor"
+  ]
  }
 ]

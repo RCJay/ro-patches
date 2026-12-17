@@ -8,3 +8,4 @@
 8 0008_armor_class_descriptions.thor
 9 0009_cracker_delay_option.thor
 10 0010_instrument_and_whip_options.thor
+11 0011_name_change_coupon.thor
